@@ -1,5 +1,4 @@
 
----
 
 ```markdown
 # File-Based Multimodal RAG System (Azure OpenAI)
