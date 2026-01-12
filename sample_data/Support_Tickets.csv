@@ -1,0 +1,4 @@
+ticket_id,description
+T001,User did not receive verification email
+T002,Verification link expired too quickly
+T003,Signup fails without clear error message

@@ -1,0 +1,6 @@
+Signup Flow Diagram
+
+- User submits signup form
+- Backend validates input
+- Verification token expires in 15 minutes
+- User must verify before login

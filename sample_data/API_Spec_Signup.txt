@@ -1,0 +1,12 @@
+POST /api/signup
+
+Request Body:
+{
+  "email": "string",
+  "password": "string"
+}
+
+Responses:
+201 Created – Signup successful, verification email sent
+400 Bad Request – Validation error
+409 Conflict – Email already exists
